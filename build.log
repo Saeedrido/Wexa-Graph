@@ -1,0 +1,54 @@
+'\\wsl.localhost\Ubuntu\home\saeedrido'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+
+> wexa-graph@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/11) ...
+   Generating static pages (2/11) 
+   Generating static pages (5/11) 
+   Generating static pages (8/11) 
+ ✓ Generating static pages (11/11)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    1.63 kB        97.6 kB
+├ ○ /_not-found                          873 B          88.1 kB
+├ ƒ /api/developers                      0 B                0 B
+├ ƒ /api/developers/[id]                 0 B                0 B
+├ ƒ /api/graph/neighborhood              0 B                0 B
+├ ƒ /api/health                          0 B                0 B
+├ ƒ /api/projects                        0 B                0 B
+├ ƒ /api/projects/[id]                   0 B                0 B
+├ ƒ /api/recommend/developers            0 B                0 B
+├ ƒ /api/recommend/projects              0 B                0 B
+├ ƒ /api/skills                          0 B                0 B
+├ ƒ /api/skills/[id]                     0 B                0 B
+├ ƒ /api/stats                           0 B                0 B
+├ ○ /developers                          1.31 kB        97.3 kB
+├ ƒ /developers/[id]                     1.48 kB        97.5 kB
+├ ○ /graph                               2.08 kB        98.1 kB
+├ ○ /matching                            1.73 kB        97.7 kB
+├ ○ /projects                            1.49 kB        97.5 kB
+├ ƒ /projects/[id]                       1.51 kB        97.5 kB
+├ ○ /recommend                           1.85 kB        97.8 kB
+├ ○ /skills                              1.41 kB        97.4 kB
+└ ƒ /skills/[id]                         1.32 kB        97.3 kB
++ First Load JS shared by all            87.3 kB
+  ├ chunks/117-da33f89511cbd4ac.js       31.7 kB
+  ├ chunks/fd9d1056-5d0c434f4506d830.js  53.6 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

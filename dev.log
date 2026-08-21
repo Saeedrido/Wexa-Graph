@@ -1,0 +1,120 @@
+
+> wexa-graph@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 10.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 13.9s (540 modules)
+ GET / 200 in 14877ms
+ ✓ Compiled in 1341ms (263 modules)
+ GET / 200 in 543ms
+ ○ Compiling /developers ...
+ ✓ Compiled /developers in 12.6s (874 modules)
+ ✓ Compiled in 3s (252 modules)
+ GET /api/stats 200 in 24874ms
+ GET /api/stats 200 in 24880ms
+ GET /api/health 200 in 24900ms
+ GET /api/health 200 in 24862ms
+ GET /developers 200 in 24805ms
+ ○ Compiling /api/developers ...
+ ✓ Compiled /api/developers in 611ms (885 modules)
+ ○ Compiling /projects ...
+ ✓ Compiled /projects in 1075ms (1143 modules)
+ GET /api/developers?search= 200 in 2178ms
+ GET /projects 200 in 1628ms
+ ✓ Compiled /skills in 438ms (893 modules)
+ ✓ Compiled in 642ms (256 modules)
+ GET /api/projects 200 in 1877ms
+ GET /api/projects 200 in 1887ms
+ GET /skills 200 in 1816ms
+ ○ Compiling /api/skills ...
+ ✓ Compiled /api/skills in 563ms (901 modules)
+ ○ Compiling /recommend ...
+ ✓ Compiled /recommend in 901ms (1163 modules)
+ GET /api/skills 200 in 2272ms
+ GET /recommend 200 in 1792ms
+ GET /api/skills 200 in 2358ms
+ ○ Compiling /matching ...
+ ✓ Compiled /matching in 776ms (1169 modules)
+ GET /matching 200 in 1139ms
+ ○ Compiling /graph ...
+ ✓ Compiled /graph in 2.3s (1177 modules)
+ GET /graph 200 in 3090ms
+ GET / 200 in 162ms
+ GET /api/health 200 in 1972ms
+ GET /api/health 200 in 2200ms
+ GET /api/stats 200 in 2645ms
+ GET /api/developers 200 in 482ms
+ ○ Compiling /developers/[id] ...
+ GET /api/stats 200 in 4307ms
+ ✓ Compiled /developers/[id] in 1599ms (1183 modules)
+ GET /developers/786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 6441ms
+ ○ Compiling /api/developers/[id] ...
+ ✓ Compiled /api/developers/[id] in 811ms (920 modules)
+ GET /api/developers/786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 9950ms
+ GET /api/developers/786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 10656ms
+ GET /api/projects 200 in 376ms
+ ○ Compiling /projects/[id] ...
+ ✓ Compiled /projects/[id] in 1218ms (1191 modules)
+ GET /projects/ad498f26-98d0-4bb5-8ff6-aa6233e13722 200 in 5832ms
+ ○ Compiling /api/projects/[id] ...
+ ✓ Compiled /api/projects/[id] in 1051ms (926 modules)
+ GET /api/projects/ad498f26-98d0-4bb5-8ff6-aa6233e13722 200 in 7740ms
+ GET /api/skills 200 in 1858ms
+ ○ Compiling /skills/[id] ...
+ ✓ Compiled /skills/[id] in 1585ms (1199 modules)
+ GET /api/projects/ad498f26-98d0-4bb5-8ff6-aa6233e13722 200 in 15917ms
+ GET /skills/d923f976-b401-4274-b97e-1ed0d90725e8 200 in 5812ms
+ ○ Compiling /api/skills/[id] ...
+ ✓ Compiled /api/skills/[id] in 807ms (924 modules)
+ GET /api/skills/d923f976-b401-4274-b97e-1ed0d90725e8 200 in 7551ms
+ GET /api/skills/d923f976-b401-4274-b97e-1ed0d90725e8 200 in 7574ms
+ GET /api/developers 200 in 302ms
+ GET /recommend?developerId=786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 227ms
+ ○ Compiling /api/recommend/projects ...
+ ✓ Compiled /api/recommend/projects in 819ms (925 modules)
+ GET /api/recommend/projects?developerId=786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 2728ms
+ GET /api/projects 200 in 2121ms
+ GET /matching?projectId=ad498f26-98d0-4bb5-8ff6-aa6233e13722 200 in 226ms
+ ○ Compiling /api/recommend/developers ...
+ ✓ Compiled /api/recommend/developers in 732ms (922 modules)
+ GET /api/recommend/developers?projectId=ad498f26-98d0-4bb5-8ff6-aa6233e13722 200 in 3517ms
+ ○ Compiling /graph ...
+ ✓ Compiled /graph in 691ms (923 modules)
+ GET /graph 200 in 1201ms
+ GET /api/developers?search=Ada 200 in 2582ms
+ ○ Compiling /api/graph/neighborhood ...
+ ✓ Compiled /api/graph/neighborhood in 837ms (922 modules)
+ GET /api/graph/neighborhood?id=786c43c9-b7e4-4c65-b105-b6b2caa4d986 200 in 4939ms
+ ○ Compiling /developers ...
+ ✓ Compiled /developers in 640ms (924 modules)
+ GET /developers 200 in 1056ms
+ GET /api/developers?search= 200 in 1764ms
+ GET /api/developers?search=Ada 200 in 482ms
+ GET /developers 200 in 173ms
+ GET /api/developers?search=zzzzznobody 200 in 332ms
+ ○ Compiling / ...
+ ✓ Compiled / in 693ms (929 modules)
+ GET / 200 in 1166ms
+ ○ Compiling /api/health ...
+ ✓ Compiled /api/health in 1149ms (931 modules)
+ ✓ Compiled (929 modules)
+ GET /api/health 200 in 3849ms
+ GET /api/stats 200 in 3853ms
+ GET /api/health 200 in 3833ms
+ GET /api/stats 200 in 3840ms
+ GET / 200 in 3759ms
+ GET /api/health 200 in 235ms
+ GET /api/health 200 in 222ms
+ GET /api/health 200 in 42ms
+ GET /api/stats 200 in 2001ms
+ GET /api/stats 200 in 2981ms
+ GET /api/stats 200 in 3002ms
+ GET /api/developers 200 in 1063ms
+ GET /api/projects 200 in 342ms
+ GET /api/skills 200 in 663ms

@@ -1,0 +1,63 @@
+'\\wsl.localhost\Ubuntu\home\saeedrido'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+SERVER READY
+PASS  / :: single nav  -- nav count=1
+PASS  / :: nav links  -- all 7 present
+PASS  / :: no console errors
+PASS  / :: no failed requests
+PASS  / :: content rendered  -- selector "text=Developer Skill" count=1
+PASS  /developers :: single nav  -- nav count=1
+PASS  /developers :: nav links  -- all 7 present
+PASS  /developers :: no console errors
+PASS  /developers :: no failed requests
+PASS  /developers :: content rendered  -- selector "text=Developer Explorer" count=1
+PASS  /projects :: single nav  -- nav count=1
+PASS  /projects :: nav links  -- all 7 present
+PASS  /projects :: no console errors
+PASS  /projects :: no failed requests
+PASS  /projects :: content rendered  -- selector "text=Project Explorer" count=1
+PASS  /skills :: single nav  -- nav count=1
+PASS  /skills :: nav links  -- all 7 present
+PASS  /skills :: no console errors
+PASS  /skills :: no failed requests
+PASS  /skills :: content rendered  -- selector "text=Skill Explorer" count=1
+PASS  /recommend :: single nav  -- nav count=1
+PASS  /recommend :: nav links  -- all 7 present
+PASS  /recommend :: no console errors
+PASS  /recommend :: no failed requests
+PASS  /recommend :: content rendered  -- selector "text=Recommend Projects" count=1
+PASS  /matching :: single nav  -- nav count=1
+PASS  /matching :: nav links  -- all 7 present
+PASS  /matching :: no console errors
+PASS  /matching :: no failed requests
+PASS  /matching :: content rendered  -- selector "text=Match Developers" count=1
+PASS  /graph :: single nav  -- nav count=1
+PASS  /graph :: nav links  -- all 7 present
+PASS  /graph :: no console errors
+PASS  /graph :: no failed requests
+PASS  /graph :: content rendered  -- selector "text=Graph Relationship" count=1
+PASS  dashboard :: db status badge  -- badge="Database connected"
+PASS  flow :: developer detail single nav  -- nav=1
+PASS  flow :: developer detail content
+PASS  flow :: project detail single nav  -- nav=1
+PASS  flow :: project detail content
+PASS  flow :: skill detail single nav  -- nav=1
+PASS  flow :: skill detail content
+PASS  flow :: recommend single nav  -- nav=1
+PASS  flow :: recommend results  -- project links=6
+PASS  flow :: matching single nav  -- nav=1
+PASS  flow :: matching results  -- matches=8
+PASS  flow :: graph single nav  -- nav=1
+PASS  flow :: graph svg rendered  -- svg count=1
+PASS  flow :: developer search filters  -- before=10 after=1
+PASS  flow :: empty state shows  -- empty markers=1
+PASS  viewport mobile :: single nav  -- nav=1
+PASS  viewport mobile :: no horizontal overflow  -- overflowPx=0
+PASS  viewport desktop :: single nav  -- nav=1
+PASS  viewport desktop :: no horizontal overflow  -- overflowPx=0
+PASS  security :: no creds in API responses  -- clean
+
+================ SUMMARY ================
+Total: 55  Passed: 55  Failed: 0
+TEST EXIT CODE: 0

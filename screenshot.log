@@ -1,0 +1,12 @@
+'\\wsl.localhost\Ubuntu\home\saeedrido'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+shot: 01-dashboard.png | wait="Active Projects" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph Developer Skill & Project Recommendation Graph Explore how developer
+shot: 02-developers.png | wait="Ada Lovelace" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph Developer Explorer Ada Lovelace Backend Engineer Lagos · 6 yrs exp A
+shot: 03-projects.png | wait="Atlas Analytics" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph Project Explorer All statuses Active Completed Atlas Analytics Platf
+shot: 04-skills.png | wait="JavaScript" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph Skill Explorer All categories Backend Data Database DevOps Frontend 
+shot: 05-developer-detail.png | wait="Projects worked on" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph ← Back to developers Ada Lovelace Backend Engineer Lagos · 6 years e
+shot: 06-project-detail.png | wait="Required skills" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph ← Back to projects Atlas Analytics Platform active Data Real-time an
+shot: 07-skill-detail.png | wait="Related skills" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph ← Back to skills CSS Frontend Developers with this skill (1) Tim Ber
+shot: 08-recommend.png | wait="a[href^='/projects/']" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph ← Dashboard Recommend Projects for a Developer How this works: we st
+shot: 09-matching.png | wait="text=/\d+% match/" found=false | WexaGraph Dashboard Developers Projects Skills Recommend Matching Graph ← Dashboard Match Developers to a Project ← Choose a different proje
